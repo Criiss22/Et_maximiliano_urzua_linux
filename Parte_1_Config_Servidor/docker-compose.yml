@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  web_seguro:
+    image: nginx:stable-alpine
+    container_name: web_seguro
+    restart: always
+    ports:
+      - "8080:80"
+    volumes:
+      - /opt/webapp/html:/usr/share/nginx/html:ro
+
